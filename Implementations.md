@@ -22,6 +22,7 @@
   * https://github.com/datopian/giftless-client: LFS client library in Python. Works with LFS in general as well as Giftless in particular. 
   * https://github.com/datopian/giftless-client-js: LFS client library in Javascript. Works with LFS in general as well as Giftless in particular.
 * [AKSW/git_lfs_server_sshauth](https://github.com/AKSW/git_lfs_server_sshauth) - a basic single-script Git LFS server with local store and SSH for authentication
+* [SCM-Manager](https://www.scm-manager.org/) - Easy-to-install server to host Git, Mercurial and SVN repositories. Supports Git LFS out of the box.
 
 # Paid Commercial (some with free versions for small teams)
 

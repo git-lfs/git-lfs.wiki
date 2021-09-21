@@ -31,7 +31,7 @@
 * [Artifactory](http://www.jfrog.com/artifactory/features/#addon-git-lfs) - store large files in a dedicated [Binary Repository Manager](https://en.wikipedia.org/wiki/Binary_repository_manager)
 * [Bitbucket Cloud](https://bitbucket.org/product/) - Supports git-lfs \([pricing](https://bitbucket.org/product/pricing?tab=host-in-the-cloud)\)
 * [Bitbucket Server](https://bitbucket.org/product/server) - Supports Git LFS in version [4.3](https://confluence.atlassian.com/display/BitbucketServer/Bitbucket+Server+4.3+release+notes) and later
-* [Microsoft Visual Studio Team Services](https://www.visualstudio.com/team-services/) - git-lfs supported in all VSTS hosted accounts and TFS 2015+
+* [Azure DevOps](https://dev.azure.com/) - git-lfs supported in all Azure DevOps hosted accounts, Azure DevOps Server, and TFS 2015+
 * [GitLab](https://about.gitlab.com/pricing/) - LFS supported, see [help page](https://docs.gitlab.com/ee/administration/lfs/manage_large_binaries_with_git_lfs.html) for setup
 
 # Free Commercial

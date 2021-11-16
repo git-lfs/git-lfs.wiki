@@ -19,13 +19,13 @@ track-large = "!git ls-files | xargs -I{} find {} -size +1m | xargs -I{} git lfs
 
 Why doesn't Git LFS handle files larger than 4 GiB on Windows?::
   Git LFS itself handles these files just fine.  However, Git LFS is usually
-  invoked by Git, and Git itself on Windows doesn't handle files using smudge
-  and clean filters (like Git LFS) that are larger than 4 GiB.  As soon as Git
-  handles this, Git LFS will work with it automatically.
+  invoked by Git, and until Git 2.34, Git itself on Windows didn't handle files
+  using smudge and clean filters (like Git LFS) that are larger than 4 GiB.
+  So you can update Git for Windows to 2.34 to natively support these file sizes.
 +
-In the mean time, you can set the environment variable `GIT_LFS_SKIP_SMUDGE` to
-`1` and run `git lfs pull` to pull down the LFS files.  This bypasses Git's
-smudging functionality and therefore avoids its limitations.
+On older versions, set `GIT_LFS_SKIP_SMUDGE` to `1` and run `git lfs pull`
+to pull down the LFS files.  This bypasses Git's smudging functionality
+and therefore avoids its limitations.
 
 Why do I end up with some of my working tree files constantly showing as modified?::
   This can happen if someone made a commit to a file that's tracked by Git LFS

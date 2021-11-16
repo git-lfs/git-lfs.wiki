@@ -68,6 +68,8 @@ $ git lfs unlock images/foo.jpg --force
 Note: Different LFS server implementations may have different permissions. Some
 may require admin privileges to unlock someone else's lock, for example.
 
+Note: Since Git LFS v3.0.0, you can specify multiple paths to lock or unlock.
+
 ## Pushing Your Changes
 
 Git LFS will verify that you're not modifying a file locked by another user when

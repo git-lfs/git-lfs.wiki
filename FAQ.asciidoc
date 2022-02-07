@@ -100,3 +100,17 @@ How do I convert from using Git LFS to a plain Git repository?::
 +
 This also rewrites history, so the Git object IDs of many, if not all, of your
 objects will change.
+
+I'm using Git LFS, but I still see GitHub's large file error.  How do I fix this?::
+  GitHub rejects large files anywhere in the history of your repository, not
+  just in the latest commit.  If you're still seeing this message, then you have
+  some large files somewhere in your history, even if in the latest commits
+  you've moved them to Git LFS.
++
+To fix this, you can use `git lfs migrate import --everything` with an
+appropriate `--include` argument.  For example, if you wanted to move your
+`.jpg` and `.png` files into Git LFS, you can do that with
+`git lfs migrate import --everything --include="\*.jpg,*.png"`.  More complicated
+patterns are possible: run `git help gitattributes` for more information on
+valid patterns.  Note that if you're specifying directories, using slashes is
+mandatory: backslashes are not allowed as path separators.

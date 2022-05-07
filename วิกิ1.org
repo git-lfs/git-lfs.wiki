@@ -1,1 +1,1 @@
-[[http://www.google.co.th][วิกิ1]]วิภาวรรณ เบียดกลาง
+[[http://www.google.co.th][วิกิ1]]https://github.com/git-lfs/git-lfs.wiki.git

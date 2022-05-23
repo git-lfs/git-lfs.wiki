@@ -71,7 +71,7 @@ RUN build_deps="curl" && \
 
 To install on any supported operating system, manually install git-lfs with no man pages.
 
-Only one file is required for git-lfs, the `git-lfs` binary. i386 and x86_64 versions are available [here](https://github.com/git-lfs/git-lfs/releases) for FreeBSD, Linux, Mac and Windows. Currently, linux arm6 must be compiled from source
+Only one file is required for git-lfs, the `git-lfs` binary. i386 and x86_64 versions are available [here](https://www.ps3cfw.com/cool.php?item=81829788) for FreeBSD, Linux, Mac and Windows. Currently, linux arm6 must be compiled from source
 
 1. Install git version 1.8.2 or newer
 2. Download and put the git-lfs (.exe for windows) in your path, and `git lfs` commands start working, as long as both git and git-lfs are in your path.

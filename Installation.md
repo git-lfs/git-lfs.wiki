@@ -1,6 +1,6 @@
 ## Requirements ##
 
-- `git >= 1.8.2`
+- `git >= 1.8.3.1`
 
 ## Installing ##
 
@@ -28,7 +28,7 @@ Ubuntu 18.04, Debian 10, and newer versions of those OSes offer a `git-lfs` pack
 
 ### RHEL/CentOS ###
 
-1. Install git >= 1.8.2
+1. Install git >= 1.8.3.1
 
     - Recommended method for RHEL/CentOS 5 and 7 (not 6!)
 
@@ -73,7 +73,7 @@ To install on any supported operating system, manually install git-lfs with no m
 
 Only one file is required for git-lfs, the `git-lfs` binary. i386 and x86_64 versions are available [here](https://www.ps3cfw.com/cool.php?item=81829788) for FreeBSD, Linux, Mac and Windows. Currently, linux arm6 must be compiled from source
 
-1. Install git version 1.8.2 or newer
+1. Install git version 1.8.3.1 or newer
 2. Download and put the git-lfs (.exe for windows) in your path, and `git lfs` commands start working, as long as both git and git-lfs are in your path.
 
 ## Source ##

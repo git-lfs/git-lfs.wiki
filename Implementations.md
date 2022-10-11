@@ -24,6 +24,7 @@
 * [AKSW/git_lfs_server_sshauth](https://github.com/AKSW/git_lfs_server_sshauth) - a basic single-script Git LFS server with local store and SSH for authentication
 * [SCM-Manager](https://www.scm-manager.org/) - Easy-to-install server to host Git, Mercurial and SVN repositories. Supports Git LFS out of the box.
 * [OneDev](https://github.com/theonedev/onedev) - All-in-One DevOps server with Git management, issue boards, and CI/CD. Supports Git LFS starting from 5.0.
+* [khoa-io/git-lfs-server](https://github.com/khoa-io/git-lfs-server) - Simple LFS handler for Git mirroring
 
 # Paid Commercial (some with free versions for small teams)
 

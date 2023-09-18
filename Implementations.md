@@ -25,6 +25,7 @@
 * [SCM-Manager](https://www.scm-manager.org/) - Easy-to-install server to host Git, Mercurial and SVN repositories. Supports Git LFS out of the box.
 * [OneDev](https://github.com/theonedev/onedev) - All-in-One DevOps server with Git management, issue boards, and CI/CD. Supports Git LFS starting from 5.0.
 * [khoa-io/git-lfs-server](https://github.com/khoa-io/git-lfs-server) - Simple LFS handler for Git mirroring
+* [charmbracelet/soft-serve](https://github.com/charmbracelet/soft-serve) - Self-hostable Git server with both HTTP and pure-SSH Git LFS implementations
 * [charmbracelet/git-lfs-transfer](https://github.com/charmbracelet/git-lfs-transfer) - Server-side implementation of the Git LFS pure-SSH protocol
 * [autovia/git-lfs-transfer](https://github.com/autovia/git-lfs-transfer) - Server-side implementation using the SSH protocol
 

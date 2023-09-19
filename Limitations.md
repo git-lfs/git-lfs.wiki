@@ -1,6 +1,7 @@
 This page lists common issues and feature requests:
 
 - GitHub currently enforces a 2 GiB size limit per-object.
+- GitHub has no way of [delete remote](https://docs.github.com/en/repositories/working-with-files/managing-large-files/removing-files-from-git-large-file-storage) Git LFS objects except from **deleting the whole repository**. Be very careful about committing sensitive info; or files large enough to fill your storage quota.
 - Windows clients with Git <2.34 corrupt files > 4Gb ([#2434](https://github.com/git-lfs/git-lfs/issues/2434))
 - Windows client must have Git Credential Manager installed/and in-use or operations may hang indefinitely ([#1763](https://github.com/git-lfs/git-lfs/issues/1763))
 - GitLab currently (as of 11.7.3 CE) has a hard coded timeout for the git-lfs-authenticate token of

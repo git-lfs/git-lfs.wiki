@@ -28,6 +28,7 @@
 * [charmbracelet/soft-serve](https://github.com/charmbracelet/soft-serve) - Self-hostable Git server with both HTTP and pure-SSH Git LFS implementations
 * [charmbracelet/git-lfs-transfer](https://github.com/charmbracelet/git-lfs-transfer) - Server-side implementation of the Git LFS pure-SSH protocol
 * [autovia/git-lfs-transfer](https://github.com/autovia/git-lfs-transfer) - Server-side implementation using the SSH protocol
+* [msangals/git-lfs-s3-proxy](https://github.com/msangals/git-lfs-s3-proxy) - A Git LFS Server that implements the Batch API and uses AWS S3 Bucket as storage.
 
 # Paid Commercial (some with free versions for small teams)
 

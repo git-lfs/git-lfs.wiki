@@ -81,9 +81,9 @@ f05131d24d * cat.bin
 
 ## LFS URL ##
 
-When using a git server that supports lfs, the lfs url defaults upon clone/adding a remote. However, sometimes the LFS server and git server are two separate services (such as the [lfs-test-server](https://github.com/github/lfs-test-server)).
+A default Git LFS endpoint URL is determined when you clone a Git repository or add a Git remote.  The endpoint identifies the server URL to which the Git LFS objects are sent.
 
-To see the lfs url, run `git lfs env`
+To see the Git LFS endpoint URL, run `git lfs env`:
 
 ```
 git-lfs/1.1.1 (GitHub; windows amd64; go 1.5.3; git 7de0397)
@@ -102,10 +102,18 @@ git config filter.lfs.smudge = "git-lfs smudge %f"
 git config filter.lfs.clean = "git-lfs clean %f"
 ```
 
-The endpoint identifies the server URL the lfs objects are sent to. When using an external server like [lfs-test-server](https://github.com/github/lfs-test-server), you need to override the default URL to point to your external URL. This can be done using `git config lfs.url = "https://my_other_server.example.com/foo/bar/info/lfs"`, however this modifies the `.git/config` file, which is a local git file, and cannot be added to your git repository. To get around this, git-lfs will also use a custom `.lfsconfig` file.
+You may sometimes need to override the default Git LFS endpoint URL; for instance, if you are using a Git LFS server like [lfs-test-server](https://github.com/github/lfs-test-server) rather than the one offered by your Git hosting service. Overriding the default endpoint URL can be done using the `lfs.url` Git configuration option, e.g.:
 
-    git config -f .lfsconfig lfs.url https://my_other_server.example.com/foo/bar/info/lfs
-    git add .lfsconfig
+```
+$ git config lfs.url "https://my_other_server.example.com/foo/bar/info/lfs"
+```
+
+However, this modifies the `.git/config` file, which is a local Git file, and which therefore cannot be added to your Git repository. To get around this and allow the Git LFS endpoint URL to be saved in the Git repository's contents, so it will be automatically defined for anyone who clones the repository, Git LFS also supports the use of the custom `.lfsconfig` file.
+
+```
+$ git config -f .lfsconfig lfs.url "https://my_other_server.example.com/foo/bar/info/lfs"
+$ git add .lfsconfig
+```
 
 Now, `git lfs env` shows:
 
@@ -117,18 +125,17 @@ Endpoint=https://my_other_server.example.com/foo/bar/info/lfs (auth=none)
 ...
 ```
 
-*Note: `http://`/`https://` endpoints are supported by the git-lfs client. As of 2.9.0, there is also support for `file:///` URLs (but not local paths); note that the colon character must be escaped as `%3a`. There is currently no direct `ssh://` support. You CAN run a local lfs-test-server if you want. `http://` should never be used over the internet, as your password will not be securely encrypted. Only use `https://`*
+*Note: `http://` and `https://` URL endpoints are supported by all versions of the Git LFS client. As of v2.9.0, there is also support for `file:///` URLs; note that the colon character must be escaped as `%3a`. Local file paths are supported as of v2.10.0. A Git LFS transport protocol using only SSH is available in the Git LFS client as of v3.0.0, allowing full `ssh://` URL support, but only if the Git LFS server also provides this support. Plain HTTP should never be used over the public Internet, as your credentials will not be securely encrypted; using HTTPS is always preferred.*
+
+*Note: The [[Implementations]] page lists a large number of available open-source and commercial Git LFS server implementations, some of which now support the full SSH transport option for Git LFS.*
 
 ## Credential caching/storage ##
 
-Since git-lfs only supports http/https, git will need to authenticate over http/https when pushing files, even if you are using ssh/git protocol for git. Without the credential helper, you will be asked to enter your username and password for EVERY connection, which is pretty unusable. To get around this, git [credential](https://git-scm.com/docs/git-credential-cache) helpers will help handling passwords for you.
+Since most commercial Git LFS storage services only support the HTTPS version of the Git LFS transfer protocol at this time, Git LFS will need to authenticate over HTTPS when pushing files, even if you are using the SSH protocol for regular Git operations. Without a credential helper, you will be asked to enter your username and password for _every_ connection, which is pretty unusable. To get around this, Git credential helpers will help by handling passwords for you.
 
-- Linux - [Cacher](https://help.github.com/articles/caching-your-github-password-in-git/#platform-linux) will store the passwords in memory so you only have to enter the password once until the session timesout (usually 900 seconds)
-- Mac - [osxkeychain](https://help.github.com/articles/caching-your-github-password-in-git/#platform-mac) to use the osx keychain for your password.
-- Windows - [wincred](https://help.github.com/articles/caching-your-github-password-in-git/#platform-windows) is the default built in for windows and should be good for most uses. There is another helper you can use called the [Git Credential Manager for Windows](https://github.com/Microsoft/Git-Credential-Manager-for-Windows) aka wincred, the successor of the old winstore helper. It has some extra authentication support for GitHub and VSTS.
-- Store - The final option is to store your username and password using the [store](https://git-scm.com/docs/git-credential-store) helper. This should only be used when no other option is available (such as automatic private builds on trusted server)
+Various options are available for different platforms.  One cross-platform option is the [Git Credential Manager](https://github.com/git-ecosystem/git-credential-manager), which is available for Windows, macOS, and Linux.  Other options include the `osxkeychain` helper provided with Git on macOS, and the `cache` [helper](https://git-scm.com/docs/git-credential-cache) for Linux, and additional options are [listed](https://git-scm.com/doc/credential-helpers) in the Git documentation.
 
-## Adding git-lfs to a pre-existing repo  ##
+## Adding Git LFS to a pre-existing repo  ##
 
 Let's create pretend repo to understand how converting to git-lfs works
 

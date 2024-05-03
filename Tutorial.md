@@ -315,4 +315,4 @@ git add "*file-type"
 git commit -m "restore "*file-type" to git from lfs"
 ```
 
-note: "*file-type" is formatted as "*.mp4"
+note: "\*file-type" is formatted as "\*.mp4"

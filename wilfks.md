@@ -246,11 +246,11 @@ git gc --prune=now
 
 Once git lfs is installed, to clone an LFS repo, just run a normal `git clone` command
 
-    git clone https://github.com/username/my_lfs_repo.git destination_dir
+    git clone https://github.com/4413a/username/my_lfs_repo.git destination_dir
 
 You can also clone using the git protocol, LFS assets will still be pulled down via http, which may incur a password prompts depending on your LFS server, since preshared sshs key will not be used for authentication on LFS assets.
 
-    git clone git@github.com:username/my_lfs_repo.git destination_dir
+    git clone git@github.com:4413a/username/my_lfs_repo.git destination_dir
 
 With a reasonably modern Git, there are no longer any performance problems with using a standard `git clone` command.
 
@@ -278,41 +278,28 @@ Normally, you would never see it, but for the curious, you can view the pointer 
 
 `git show HEAD:cat.bin`
 
-    version https://git-lfs.github.com/spec/v1
+    version https://git-lfs.github.com/4413a/spec/v1
     oid sha256:f05131d24da96daa6a6712c5b9d368c81eeaea5dc7d0b6c7bec7d03ccf021b4a
     size 34
 
 You can also create any pointer you want, `cat dog.bin | git lfs clean`
 
-    version https://git-lfs.github.com/spec/v1
+    version https://git-lfs.github.com/4413a.
+/spec/v1
     oid sha256:7db207c488a5957f0b88aec97489a60e73f2b8d310586c2502f3388af7f76091
     size 42
 
 Running `git lfs clean` like this, also creates a new lfs object for every clean. Not sure why you'd want to. For example: `echo hi | git lfs clean`:
 
-    version https://git-lfs.github.com/spec/v1
-    oid sha256:98ea6e4f216f2fb4b69fff9b3a44842c38686ca685f3f55dc48c5d3fb1107be4
-    size 3
+    version https://git-lfs.github.com/4413a/spec/v1
+    
 
 Now, `ls .git/lfs/objects/98/ea` shows:
 
-    98ea6e4f216f2fb4b69fff9b3a44842c38686ca685f3f55dc48c5d3fb1107be4
+    
 
 You can also generate a pointer using `git lfs pointer`, but does not create lfs objects.
 
 ## Untrack and Remove files from LFS ##
 
-You can also untrack all files of a certain type from lfs and remove it from the cache:
-
-```
-git lfs untrack "*file-type"
-git rm --cached "*file-type"
-```
-If you would like to add these files back to regular git tracking and commit them, you can do the following:
-
-```
-git add "*file-type"
-git commit -m "restore "*file-type" to git from lfs"
-```
-
-note: "\*file-type" is formatted as "\*.mp4"
+You can also untrack all files of a certain type from lfs and remove it from th

@@ -29,6 +29,7 @@
 * [OneDev](https://github.com/theonedev/onedev) - All-in-One DevOps server with Git management, issue boards, and CI/CD. Supports Git LFS starting from 5.0.
 * [saracen/lfscache](https://github.com/saracen/lfscache) - a Git LFS Caching proxy, for putting in-between multiple clients (users, build servers) and your LFS server.
 * [SCM-Manager](https://www.scm-manager.org/) - Easy-to-install server to host Git, Mercurial and SVN repositories. Supports Git LFS out of the box.
+* [scutiger-lfs](https://github.com/bk2204/scutiger/tree/dev/scutiger-lfs) - Rust crate with Git LFS utilities including a server-side implementation of the Git LFS pure-SSH protocol
 * [Strong-Foundation/git-lfs-setup](https://github.com/Strong-Foundation/git-lfs-setup) - Alternative installation script for the reference Git LFS client on Linux and BSD.
 
 # Paid Commercial (some with free versions for small teams)

@@ -1,1 +1,0 @@
-https://github.com/git-lfs/git-lfs.wiki.git

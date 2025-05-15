@@ -34,8 +34,8 @@
 * [Strong-Foundation/git-lfs-setup](https://github.com/Strong-Foundation/git-lfs-setup) - Alternative installation script for the reference Git LFS client on Linux and BSD.
 
 # Paid Commercial (some with free versions for small teams)
-
 * [Artifactory](http://www.jfrog.com/artifactory/features/#addon-git-lfs) - store large files in a dedicated [Binary Repository Manager](https://en.wikipedia.org/wiki/Binary_repository_manager)
+* [Assembla](https://get.assembla.com) - Supports git-lfs with no file size limits; [Pricing](https://get.assembla.com/pricing)
 * [Azure DevOps](https://dev.azure.com/) - git-lfs supported in all Azure DevOps hosted accounts, Azure DevOps Server, and TFS 2015+
 * [Bitbucket Cloud](https://bitbucket.org/product/) - Supports git-lfs \([pricing](https://bitbucket.org/product/pricing?tab=host-in-the-cloud)\)
 * [Bitbucket Server](https://bitbucket.org/product/server) - Supports Git LFS in version [4.3](https://confluence.atlassian.com/display/BitbucketServer/Bitbucket+Server+4.3+release+notes) and later

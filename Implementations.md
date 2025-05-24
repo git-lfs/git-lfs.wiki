@@ -23,6 +23,7 @@
 * [jasonwhite/rudolfs](https://github.com/jasonwhite/rudolfs) - An encrypting, caching, Git LFS server with an S3 back-end (Rust).
 * [khoa-io/git-lfs-server](https://github.com/khoa-io/git-lfs-server) - Simple LFS handler for Git mirroring
 * [kzwang/node-git-lfs](https://github.com/kzwang/node-git-lfs) - a Javascript implementation that supports S3 and MongoDB GridFS
+* [LFSonar](https://github.com/NESA-lab/LFSonar) - Security analysis tool for Git LFS services.
 * [meltingice/git-lfs-s3](https://github.com/meltingice/git-lfs-s3) - store large files in Amazon S3 (v1 legacy api only).
 * [metalogical/BigFiles](https://github.com/metalogical/BigFiles/) – Go implementation targeting the S3 API, with support for AWS Lambda.
 * [mgax/lfs](https://github.com/mgax/lfs) - a Python implementation of Git LFS Server that stores blobs on the filesystem (v1 legacy api only).

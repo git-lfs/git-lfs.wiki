@@ -29,6 +29,7 @@
 * [mgax/lfs](https://github.com/mgax/lfs) - a Python implementation of Git LFS Server that stores blobs on the filesystem (v1 legacy api only).
 * [msangals/git-lfs-s3-proxy](https://github.com/msangals/git-lfs-s3-proxy) - A Git LFS Server that implements the Batch API and uses AWS S3 Bucket as storage.
 * [OneDev](https://github.com/theonedev/onedev) - All-in-One DevOps server with Git management, issue boards, and CI/CD. Supports Git LFS starting from 5.0.
+* [nicolas-graves/lfs-s3](https://github.com/nicolas-graves/lfs-s3) - a Custom Transfer Agent for Git LFS which sends LFS files to an AWS S3 bucket.
 * [saracen/lfscache](https://github.com/saracen/lfscache) - a Git LFS Caching proxy, for putting in-between multiple clients (users, build servers) and your LFS server.
 * [SCM-Manager](https://www.scm-manager.org/) - Easy-to-install server to host Git, Mercurial and SVN repositories. Supports Git LFS out of the box.
 * [scutiger-lfs](https://github.com/bk2204/scutiger/tree/dev/scutiger-lfs) - Rust crate with Git LFS utilities including a server-side implementation of the Git LFS pure-SSH protocol

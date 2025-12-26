@@ -75,6 +75,6 @@ Download the appropriate package, unpack it, and place the `git-lfs` binary (`gi
 Building requires a standard Unix environment with GNU make and Bash.  On Windows, you should install GNU make (e.g., via Chocolatey) and build under Git Bash.
 
 1. Ensure that you have a reasonably modern version of [Go](https://golang.org).
-2. If you are using Windows, build `goversioninfo` (e.g., with `go get github.com/josephspurrier/goversioninfo/cmd/goversioninfo`) and place the binary in your PATH.
+2. If you are using Windows, build `goversioninfo` (e.g., with `go install github.com/josephspurrier/goversioninfo/cmd/goversioninfo@latest`) and place the binary in your PATH.
 3. Obtain a copy of the repository with `git clone` (into the appropriate location within your `$GOPATH`).
 4. In your copy of the source, execute `make` to ensure that you are able to build a fresh copy of Git LFS. If successful, the binary will appear in `bin/git-lfs`.

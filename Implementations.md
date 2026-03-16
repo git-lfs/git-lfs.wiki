@@ -1,6 +1,7 @@
 # Open Source
 * [AKSW/git_lfs_server_sshauth](https://github.com/AKSW/git_lfs_server_sshauth) - a basic single-script Git LFS server with local store and SSH for authentication
 * [alanedwardes/Estranged.Lfs](https://github.com/alanedwardes/Estranged.Lfs) - a C#.net implementation using AWS Lambda, API Gateway and S3.
+* [Anchor LFS](https://github.com/refringe/anchor-lfs) - A GoLang implementation, authenticates using GitHub, supports S3 and file locking
 * [artemkin/git-lfs-server](https://github.com/artemkin/git-lfs-server) - Git LFS server with PAM authentication
 * [autovia/git-lfs-transfer](https://github.com/autovia/git-lfs-transfer) - Server-side implementation using the SSH protocol
 * [bozaro/git-as-svn](https://github.com/bozaro/git-as-svn) - subversion frontend for git repositories with [embedded Git LFS server](https://bozaro.github.io/git-as-svn/htmlsingle/git-as-svn.html#_lfs)

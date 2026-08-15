@@ -14,6 +14,7 @@
 * [datopian/giftless](https://github.com/datopian/giftless) - A modern standalone pluggable Git LFS server implemented in Python 3.x supporting the latest protocols. Pluggable backends with existing support for local, Azure, S3 and Google Cloud backends. Pluggable  JWT based authentication / authorization mechanism. Also includes multipart support (extension to LFS protocol).
   * https://github.com/datopian/giftless-client: LFS client library in Python. Works with LFS in general as well as Giftless in particular. 
   * https://github.com/datopian/giftless-client-js: LFS client library in Javascript. Works with LFS in general as well as Giftless in particular.
+* [FerrLabs/LFSX](https://github.com/FerrLabs/LFSX) - A Git LFS server in Rust that stores each object once across repositories, compresses at rest with zstd, and serves resumable ranged downloads. Supports file locking, and delegates push and pull permissions to GitHub or GitLab.
 * [git-lfs-fuse](https://github.com/git-lfs-fuse/git-lfs-fuse) - Mount Git LFS repositories as local Filesystem in Userspace (FUSE) directories.
 * [Gitblit](http://gitblit.com/) - Open-source pure Java Git solution with embedded Git-LFS support
 * [GitBucket](https://github.com/gitbucket/gitbucket/) - Open-source Git platform powered by Scala with GitLFS support on the local file system
